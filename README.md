@@ -1,2 +1,1 @@
-# reading_from_terminal
-Reading data from terminal (keyboard) by Rust Programming Language
+# Reading from Terminal by Rust Programming Language.
